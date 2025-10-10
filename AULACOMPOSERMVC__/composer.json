@@ -1,0 +1,11 @@
+{
+    "name": "admin/aula-composermvc",
+    "type": "project",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Admin\\AulaComposermvc\\": "src/"
+        }
+    },
+    "require": {}
+}
